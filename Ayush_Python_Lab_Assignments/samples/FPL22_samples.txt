@@ -1,0 +1,41 @@
+FPL22 - Sample Input/Output Pairs
+
+Sample 1 (this sample produced the submitted PNG charts)
+Input:
+4
+January 1000
+February 1500
+March 2000
+April 1800
+
+Output:
+Total Sales: 6300.00
+Highest Sales Label: March
+Highest Sales: 2000.00
+Charts saved successfully.
+
+Sample 2
+Input:
+3
+Monday 500
+Tuesday 700
+Wednesday 600
+
+Output:
+Total Sales: 1800.00
+Highest Sales Label: Tuesday
+Highest Sales: 700.00
+Charts saved successfully.
+
+Sample 3 (tie; first record is selected)
+Input:
+3
+North 1000
+South 1500
+East 1500
+
+Output:
+Total Sales: 4000.00
+Highest Sales Label: South
+Highest Sales: 1500.00
+Charts saved successfully.
